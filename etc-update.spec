@@ -1,6 +1,6 @@
 Name:		etc-update
 Version:	20020731
-Release:	13
+Release:	14
 Summary:	Mergemaster for Linux
 Source0:	%{name}-%{version}.tar.bz2
 Source1:	%{name}.1
@@ -18,7 +18,7 @@ files and merge any changes. A tedious and much forgotten job.
 
 %prep
 %setup -q
-%patch0 -p1 -b .foo
+%patch 0 -p1 -b .foo
 
 %build
 
